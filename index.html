@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora - Smart Deal Finder</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/velora-logo.png" alt="Velora Logo" class="logo-image">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#favourite-list">Favourite Brands</a>
+            <a href="#deals">Explore Deals</a>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <img src="images/velora-banner.png" alt="Velora Shopping Deals" class="hero-banner">
+
+        <h1>Discover the Best Deals</h1>
+        <p>Find amazing discounts from your favourite brands.</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search brands or products...">
+            <button>Search</button>
+        </div>
+
+        <div id="search-results" class="search-results"></div>
+    </main>
+
+    <!-- FAVOURITE BRANDS -->
+    <section class="brands-section">
+        <h2>Your Favourite Brands</h2>
+        <p>Select the brands you love to follow.</p>
+
+        <div class="brands-container">
+
+            <div class="brand-card">
+                <img src="images/brands/nike.jpg" alt="Nike Logo" class="brand-logo">
+                <h3>Nike</h3>
+                <button>Follow</button>
+            </div>
+
+            <div class="brand-card">
+                <img src="images/brands/adidas.jpg" alt="Adidas Logo" class="brand-logo">
+                <h3>Adidas</h3>
+                <button>Follow</button>
+            </div>
+
+            <div class="brand-card">
+                <img src="images/brands/puma.png" alt="Puma Logo" class="brand-logo">
+                <h3>Puma</h3>
+                <button>Follow</button>
+            </div>
+
+            <div class="brand-card">
+                <img src="images/brands/zara.jpg" alt="Zara Logo" class="brand-logo">
+                <h3>Zara</h3>
+                <button>Follow</button>
+            </div>
+
+            <div class="brand-card">
+                <img src="images/brands/hm.jpg" alt="H&M Logo" class="brand-logo">
+                <h3>H&M</h3>
+                <button>Follow</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MY FAVOURITES -->
+    <section class="my-favourites">
+        <h2>My Favourite Brands</h2>
+        <p>Here are the brands you follow.</p>
+
+        <div id="favourite-list" class="favourite-list"></div>
+    </section>
+
+    <!-- PRODUCT COLLECTION -->
+    <section class="products-section">
+        <h2>Explore Popular Products</h2>
+        <p>Discover popular fashion and footwear picks.</p>
+
+        <div class="products-container">
+
+            <div class="product-card">
+                <img src="images/products/shoes.avif" alt="Running Shoes">
+                <h3>Running Shoes</h3>
+                <p>Explore comfortable everyday running shoes.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/sneakers.avif" alt="Sneakers">
+                <h3>Stylish Sneakers</h3>
+                <p>Find stylish sneakers for your daily outfits.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/hoodie.webp" alt="Hoodie">
+                <h3>Casual Hoodie</h3>
+                <p>Explore comfortable casual hoodies.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/jacket.jpg" alt="Jacket">
+                <h3>Modern Jacket</h3>
+                <p>Discover jackets for a stylish look.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPLORE DEALS -->
+    <section class="deals-section" id="deals">
+        <h2>Explore Latest Deals</h2>
+        <p>Explore deals available in our database.</p>
+
+        <div class="deals-container" id="latest-deals">
+            <p>Search for "all deals" to explore available offers.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h2>Velora</h2>
+        <p>Your Smart Brand Discount Finder</p>
+        <p>© 2026 Velora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
