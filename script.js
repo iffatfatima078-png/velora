@@ -15,7 +15,7 @@ searchButton.addEventListener("click", function () {
     searchButton.disabled = true;
     searchButton.innerText = "Searching...";
 
-    fetch("https://velora-bot.app.n8n.cloud/webhook-test/velora-search", {
+    fetch("https://velora-bot.app.n8n.cloud/webhook/velora-search", {
         method: "POST",
         headers: {
             "Content-Type": "application/x-www-form-urlencoded"
