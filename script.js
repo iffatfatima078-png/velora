@@ -24,7 +24,11 @@ searchButton.addEventListener("click", function () {
             search: searchValue
         })
     })
-    .then(response => response.text())
+    .then(response => {
+    console.log("Status:", response.status);
+    console.log("Response OK:", response.ok);
+    return response.text();
+})
     .then(data => {
 
         console.log("Velora response:", data);
